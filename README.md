@@ -1,14 +1,14 @@
 Hand Cricket Game 🏏. A simple terminal-based hand cricket game built using Python.
 
-Features:
+★Features:
 
-Random computer moves
-Batting and bowling innings
-Score tracking
-Win/Loss detection
-Concepts Used:
+- Random computer moves
+- Batting and bowling innings
+- Score tracking
+- Win/Loss detection
+- Concepts Used:
 
-Loops
-If-Else
-Random Module
-User Input
+★Loops:
+-If-Else
+-Random Module
+-User Input
